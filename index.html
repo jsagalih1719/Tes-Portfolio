@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jauhari Sagalih | Portfolio</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Use Inter font -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Custom background pattern for the image feel */
+        .bg-pattern {
+            background-color: #000000;
+            background-image: radial-gradient(#333333 1px, transparent 1px);
+            background-size: 15px 15px;
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-yellow': '#FACC15', // Tailwind yellow-400 or similar bright yellow
+                        'dark-bg': '#101010',
+                        'dark-card': '#1C1C1C',
+                        'light-text': '#E5E5E5',
+                        'faded-text': '#A0A0A0',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-dark-bg text-light-text bg-pattern min-h-screen">
+
+    <!-- Header / Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-dark-bg/95 backdrop-blur-sm shadow-md">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-center h-16">
+                <div class="flex space-x-8 md:space-x-12">
+                    <a href="#about" class="text-light-text uppercase text-sm font-semibold hover:text-primary-yellow transition duration-300">About Me</a>
+                    <a href="#experience" class="text-light-text uppercase text-sm font-semibold hover:text-primary-yellow transition duration-300">Experience</a>
+                    <a href="#skills" class="text-light-text uppercase text-sm font-semibold hover:text-primary-yellow transition duration-300">Skills</a>
+                    <a href="#contact" class="text-light-text uppercase text-sm font-semibold hover:text-primary-yellow transition duration-300">Contact</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="relative max-w-7xl mx-auto pt-16 pb-20 px-4 sm:px-6 lg:px-8 overflow-hidden">
+        <div class="flex flex-col lg:flex-row items-center lg:items-start">
+            
+            <!-- Left Content Area -->
+            <div class="lg:w-1/2 w-full pr-0 lg:pr-16 order-2 lg:order-1 mt-10 lg:mt-0">
+                
+                <!-- Name and Title -->
+                <div class="mb-8">
+                    <h1 class="text-6xl sm:text-7xl md:text-8xl font-black leading-none uppercase tracking-tight">
+                        JAUHARI
+                    </h1>
+                    <h1 class="text-6xl sm:text-7xl md:text-8xl font-black leading-none uppercase tracking-tight relative inline-block">
+                        SAGALIH
+                        <!-- Yellow underline effect -->
+                        <span class="absolute bottom-0 left-0 h-2 bg-primary-yellow w-full"></span>
+                    </h1>
+                </div>
+
+                <p class="text-lg text-faded-text font-medium mb-12 uppercase tracking-widest">
+                    EXPERIENCED CREATIVE & GRAPHIC DESIGNER
+                </p>
+
+                <!-- About Me Card -->
+                <div id="about" class="bg-dark-card p-6 md:p-8 rounded-xl shadow-2xl border-l-4 border-primary-yellow mb-12">
+                    <h2 class="text-2xl font-bold mb-4 text-primary-yellow">About Me</h2>
+                    <p class="text-faded-text leading-relaxed">
+                        Passionate Graphic Designer focused on overseeing all phases of projects. Successful at creating brand messages, strategies, and key graphic productions. Resourceful and hardworking with know-how to produce top-notch content using Adobe Creative Suite. Currently expanding skills in UI & UX Design.
+                    </p>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#" class="inline-flex items-center justify-center px-8 py-3 text-lg font-bold rounded-xl border-2 border-primary-yellow text-primary-yellow hover:bg-primary-yellow hover:text-dark-bg transition duration-300 shadow-lg">
+                        <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                        Download Portfolio
+                    </a>
+                    <a href="#contact" class="inline-flex items-center justify-center px-8 py-3 text-lg font-bold rounded-xl bg-primary-yellow text-dark-bg hover:bg-yellow-300 transition duration-300 shadow-xl">
+                        Hire Me Now
+                    </a>
+                </div>
+
+            </div>
+            
+            <!-- Right Image Area -->
+            <div class="lg:w-1/2 w-full flex justify-center lg:justify-end order-1 lg:order-2">
+                <!-- Placeholder Image -->
+                <!-- The image is positioned to look like it's bursting out of the container on the right -->
+                <img 
+                    src="https://placehold.co/800x800/222/FFF?text=Awesome+Creative" 
+                    alt="Jauhari Sagalih - Creative Designer" 
+                    class="w-full max-w-sm md:max-w-md lg:max-w-lg object-cover rounded-tl-xl shadow-2xl transition duration-500 ease-in-out hover:scale-[1.02] hover:shadow-primary-yellow/30"
+                    style="clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%); margin-right: -40px; margin-bottom: -40px;"
+                >
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Placeholder for other sections (Experience, Skills, Contact) -->
+    <section id="experience" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 mt-10">
+        <h2 class="text-4xl font-bold border-b-4 border-primary-yellow inline-block pb-1 mb-10">Experience</h2>
+        <div class="grid md:grid-cols-2 gap-8 text-faded-text">
+            <div class="p-4 bg-dark-card rounded-xl">
+                <h3 class="text-2xl text-light-text font-semibold">Senior Designer</h3>
+                <p class="text-primary-yellow mb-2">Creative Agency, 2020 - Present</p>
+                <ul class="list-disc list-inside space-y-1">
+                    <li>Led design strategy for 5+ major client campaigns.</li>
+                    <li>Mentored junior design staff on best practices.</li>
+                </ul>
+            </div>
+            <div class="p-4 bg-dark-card rounded-xl">
+                <h3 class="text-2xl text-light-text font-semibold">Junior Designer</h3>
+                <p class="text-primary-yellow mb-2">Startup XYZ, 2018 - 2020</p>
+                <ul class="list-disc list-inside space-y-1">
+                    <li>Developed visual assets for marketing and social media.</li>
+                    <li>Collaborated on website redesign projects.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+        <h2 class="text-4xl font-bold border-b-4 border-primary-yellow inline-block pb-1 mb-10">Skills</h2>
+        <div class="flex flex-wrap gap-4">
+            <span class="px-4 py-2 bg-primary-yellow text-dark-bg font-bold rounded-full text-sm">Adobe Photoshop</span>
+            <span class="px-4 py-2 bg-dark-card border border-primary-yellow text-light-text font-medium rounded-full text-sm">Illustrator</span>
+            <span class="px-4 py-2 bg-primary-yellow text-dark-bg font-bold rounded-full text-sm">Figma</span>
+            <span class="px-4 py-2 bg-dark-card border border-primary-yellow text-light-text font-medium rounded-full text-sm">UI/UX Design</span>
+            <span class="px-4 py-2 bg-primary-yellow text-dark-bg font-bold rounded-full text-sm">Branding</span>
+            <span class="px-4 py-2 bg-dark-card border border-primary-yellow text-light-text font-medium rounded-full text-sm">Web Design</span>
+        </div>
+    </section>
+
+    <section id="contact" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+        <h2 class="text-4xl font-bold border-b-4 border-primary-yellow inline-block pb-1 mb-10">Contact</h2>
+        <p class="text-lg text-faded-text mb-6">Tertarik untuk berkolaborasi? Hubungi saya!</p>
+        <!-- Simple Contact Form Placeholder -->
+        <form class="space-y-4 max-w-lg">
+            <div>
+                <input type="text" placeholder="Nama Anda" class="w-full p-3 bg-dark-card border border-gray-700 rounded-lg focus:border-primary-yellow focus:ring focus:ring-primary-yellow/50 transition" required>
+            </div>
+            <div>
+                <input type="email" placeholder="Email Anda" class="w-full p-3 bg-dark-card border border-gray-700 rounded-lg focus:border-primary-yellow focus:ring focus:ring-primary-yellow/50 transition" required>
+            </div>
+            <div>
+                <textarea placeholder="Pesan Anda" rows="4" class="w-full p-3 bg-dark-card border border-gray-700 rounded-lg focus:border-primary-yellow focus:ring focus:ring-primary-yellow/50 transition" required></textarea>
+            </div>
+            <button type="submit" class="w-full inline-flex items-center justify-center px-8 py-3 text-lg font-bold rounded-xl bg-primary-yellow text-dark-bg hover:bg-yellow-300 transition duration-300 shadow-xl">
+                Kirim Pesan
+            </button>
+        </form>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 border-t border-gray-800 text-center text-faded-text text-sm">
+        <p>&copy; 2025 Jauhari Sagalih. All rights reserved. Built with Tailwind CSS.</p>
+    </footer>
+
+</body>
+</html>
